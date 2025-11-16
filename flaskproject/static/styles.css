@@ -1,0 +1,84 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    background: white;
+    width: 450px;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.boton {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background: #0056b3;
+}
+
+.resultado {
+    margin-top: 15px;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* CENTRAR LA PÁGINA DE INICIO */
+.inicio-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;  /* ocupa toda la pantalla */
+}
+
+/* ESTILO DE LOS BOTONES DEL MENÚ */
+.menu-botones {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.boton-menu {
+    background-color: #007bff;
+    color: white;
+    padding: 20px 40px;
+    font-size: 24px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.boton-menu:hover {
+    background-color: #0056b3;
+}
